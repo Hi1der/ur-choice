@@ -1,0 +1,127 @@
+<resources>
+    <string name="app_name">OSINT Intelligence Platform</string>
+    <string name="app_tagline">Mobile Cybersecurity &amp; Open-Source Research</string>
+    <string name="app_version_label">Version 1.0 · Foundation Milestone</string>
+
+    <!-- Navigation & Drawer -->
+    <string name="cd_open_navigation_drawer">Open navigation menu</string>
+    <string name="cd_app_logo">OSINT Intelligence Platform logo</string>
+    <string name="drawer_section_overview">Command</string>
+    <string name="drawer_section_modules">Intelligence Modules</string>
+    <string name="drawer_section_workspace">Workspace</string>
+    <string name="drawer_footer_status">Offline Foundation · No Live APIs</string>
+
+    <!-- Destinations -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_investigations">Investigations</string>
+    <string name="nav_digital_footprint">Digital Footprint</string>
+    <string name="nav_username_research">Username Research</string>
+    <string name="nav_domain_intelligence">Domain Intelligence</string>
+    <string name="nav_ip_information">IP Information</string>
+    <string name="nav_security_research">Security Research</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Shared Labels -->
+    <string name="badge_foundation_module">Foundation Module</string>
+    <string name="badge_placeholder">Placeholder</string>
+    <string name="badge_not_connected">Not Connected</string>
+    <string name="placeholder_action_notice">%1$s is a placeholder in this foundation milestone.</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_welcome_eyebrow">WORKSTATION OVERVIEW</string>
+    <string name="dashboard_welcome_title">Welcome to OSINT Intelligence Platform</string>
+    <string name="dashboard_welcome_subtitle">A modular mobile cybersecurity workstation prepared for structured open-source research.</string>
+    <string name="dashboard_stats_heading">Session Metrics</string>
+    <string name="dashboard_stat_investigations">Investigations</string>
+    <string name="dashboard_stat_footprints">Footprint Records</string>
+    <string name="dashboard_stat_lookups">Module Queries</string>
+    <string name="dashboard_stat_reports">Saved Reports</string>
+    <string name="dashboard_quick_access_heading">Quick Access</string>
+    <string name="dashboard_quick_investigations_desc">Organize case files and research targets</string>
+    <string name="dashboard_quick_domain_desc">DNS, registration, and host structure</string>
+    <string name="dashboard_quick_ip_desc">Network routing and address metadata</string>
+    <string name="dashboard_quick_username_desc">Self-audit handle correlation methodology</string>
+    <string name="dashboard_recent_activity_heading">Recent Activity</string>
+    <string name="dashboard_recent_activity_empty_title">No Recent Activity</string>
+    <string name="dashboard_recent_activity_empty_body">Activity logs will appear here once research modules and local persistence are enabled.</string>
+    <string name="dashboard_getting_started_heading">Getting Started</string>
+    <string name="dashboard_getting_started_body">Use the navigation menu or quick-access tiles above to inspect each workstation module. Live network lookups, local storage, and authentication are intentionally deferred until later milestones.</string>
+
+    <!-- Investigations -->
+    <string name="investigations_intro_title">Case Management</string>
+    <string name="investigations_intro_body">Structure cybersecurity inquiries by grouping domains, IP addresses, handles, and notes into dedicated case workspaces.</string>
+    <string name="investigations_empty_title">No Investigations Yet</string>
+    <string name="investigations_empty_body">Your investigation queue is empty. Create an investigation workspace once case persistence is implemented.</string>
+    <string name="investigations_create_action">Create Investigation (Placeholder)</string>
+
+    <!-- Digital Footprint -->
+    <string name="footprint_intro_title">Digital Footprint Analysis</string>
+    <string name="footprint_intro_body">Catalog public exposure points, associated email aliases, domains, and public artifacts discovered during authorized assessments.</string>
+    <string name="footprint_empty_title">No Footprint Records</string>
+    <string name="footprint_empty_body">No digital footprint records have been logged yet. Added records will be listed here with source provenance.</string>
+    <string name="footprint_add_action">Add Record (Placeholder)</string>
+
+    <!-- Username Research -->
+    <string name="username_intro_title">Username Correlation</string>
+    <string name="username_intro_body">Evaluate handle reuse patterns across public services to identify potential account exposure or impersonation risks.</string>
+    <string name="username_self_audit_title">Self-Audit &amp; Authorized Scope</string>
+    <string name="username_self_audit_body">This module is designed for self-auditing your own public presence and conducting authorized security reviews. Automated platform enumeration is disabled in this foundation build.</string>
+    <string name="username_empty_title">No Username Audits Recorded</string>
+    <string name="username_empty_body">No handle audits have been initiated. Results and platform verification status will populate here in a future milestone.</string>
+
+    <!-- Domain Intelligence -->
+    <string name="domain_intro_title">Domain Intelligence</string>
+    <string name="domain_intro_body">Inspect domain registration records, DNS configurations, mail routing, and certificate transparency metadata without active probing.</string>
+    <string name="domain_input_label">Target Domain</string>
+    <string name="domain_input_placeholder">example.org</string>
+    <string name="domain_input_supporting">Enter a fully qualified domain name. Live WHOIS and DNS queries are not connected yet.</string>
+    <string name="domain_lookup_action">Run Domain Lookup (Placeholder)</string>
+    <string name="domain_results_empty_title">Awaiting Domain Input</string>
+    <string name="domain_results_empty_body">No lookup has been executed. Structured DNS, registrar, and TLS summary cards will render here once resolvers are wired.</string>
+
+    <!-- IP Information -->
+    <string name="ip_intro_title">IP Information</string>
+    <string name="ip_intro_body">Examine IPv4 and IPv6 routing prefixes, autonomous system ownership, reverse DNS, and regional allocation records.</string>
+    <string name="ip_input_label">IPv4 or IPv6 Address</string>
+    <string name="ip_input_placeholder">192.0.2.1</string>
+    <string name="ip_input_supporting">Enter an IP address to stage a query. Network telemetry and ASN lookups are not connected yet.</string>
+    <string name="ip_lookup_action">Inspect IP Address (Placeholder)</string>
+    <string name="ip_results_empty_title">Awaiting IP Input</string>
+    <string name="ip_results_empty_body">No address inspection has run. ASN, prefix, and geolocation cards will appear here in a later milestone.</string>
+
+    <!-- Security Research -->
+    <string name="research_intro_title">Educational Research Library</string>
+    <string name="research_intro_body">Reference methodologies, OSINT verification checklists, and defensive security frameworks for structured analysis.</string>
+    <string name="research_categories_heading">Research Categories</string>
+    <string name="research_cat_recon_title">Passive Reconnaissance</string>
+    <string name="research_cat_recon_desc">DNS, certificate logs, and public registry methodology</string>
+    <string name="research_cat_infra_title">Infrastructure Mapping</string>
+    <string name="research_cat_infra_desc">ASN relationships, netblocks, and service attribution</string>
+    <string name="research_cat_identity_title">Identity &amp; Exposure Hygiene</string>
+    <string name="research_cat_identity_desc">Self-audit practices and credential exposure prevention</string>
+    <string name="research_cat_verification_title">Source Verification</string>
+    <string name="research_cat_verification_desc">Evidence validation and analytical confidence scoring</string>
+    <string name="research_empty_title">No Saved Research Notes</string>
+    <string name="research_empty_body">Reference briefs and saved methodology checklists will appear here as the knowledge base expands.</string>
+
+    <!-- Reports -->
+    <string name="reports_intro_title">Intelligence Reports</string>
+    <string name="reports_intro_body">Compile structured findings, methodology notes, and executive summaries into portable assessment briefings.</string>
+    <string name="reports_empty_title">No Reports Generated</string>
+    <string name="reports_empty_body">Your report archive is empty. Draft and export capabilities will be introduced in a subsequent milestone.</string>
+    <string name="reports_create_action">Create Report (Placeholder)</string>
+
+    <!-- Settings -->
+    <string name="settings_account_heading">Account</string>
+    <string name="settings_account_title">Researcher Profile</string>
+    <string name="settings_account_subtitle">Authentication and cloud synchronization are not configured in this foundation milestone.</string>
+    <string name="settings_privacy_heading">Privacy &amp; Security</string>
+    <string name="settings_privacy_storage_title">Local Data Retention</string>
+    <string name="settings_privacy_storage_subtitle">Placeholder: No persistent database or telemetry storage is active.</string>
+    <string name="settings_privacy_network_title">Offline Safety Mode</string>
+    <string name="settings_privacy_network_subtitle">Placeholder: External API connections are disabled by design.</string>
+    <string name="settings_about_heading">About Application</string>
+    <string name="settings_about_description">OSINT Intelligence Platform is a mobile cybersecurity research workstation built with Jetpack Compose and Material 3.</string>
+    <string name="settings_about_milestone">Milestone 1 · Core Navigation &amp; Screen Architecture</string>
+</resources>
